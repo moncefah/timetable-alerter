@@ -1,0 +1,14 @@
+bin/
+dist/
+*.exe
+*.out
+*.test
+coverage.out
+.vscode/
+.idea/
+.DS_Store
+*.db
+*.sqlite*
+**/api/swagger.*
+**/api/docs.go
+.env
